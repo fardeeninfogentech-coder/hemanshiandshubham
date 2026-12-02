@@ -18,7 +18,7 @@ export const metadata= {
 
   openGraph: {
     title: "Hemanshi (Charmi) & Shubham Sa",
-    description: "Join as they begin their forever. 11 & 12 December, 2026",
+    description: "Join as they begin their forever. 1, 2 & 3 February, 2026",
     url: "https://hemanshiandshubham.vercel.app/",
     siteName: "InviteArc",
     images: [
@@ -36,7 +36,7 @@ export const metadata= {
   twitter: {
     card: "summary_large_image",
     title: "Hemanshi (Charmi) & Shubham Sa",
-    description: "Join as they begin their forever. 11 & 12  November, 2026",
+    description: "Join as they begin their forever. 1, 2 & 3 February, 2026",
     images: ["/og.jpg"],
   },
 
