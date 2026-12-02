@@ -1,6 +1,6 @@
 "use client";
 
-const requestNames = ["Late Smt Saroj Ben", "Late Shri Nandlal bhai Sanghvi "];
+const requestNames = ["Sushila- Rajkumar Burad", "Kanta- Dinesh Burad", "Sunita- Praveen Burad", "Sejal Burad and Daksh Burad", "And Entire Burad’s Family"];
 
 export default function LadkiWeather() {
   return (
@@ -15,8 +15,8 @@ export default function LadkiWeather() {
         className="w-full max-w-xl rounded-3xl bg-gradient-to-br from-[#8c1212] to-[#5c0505]
         border border-[#a8641a]/60 px-6 py-10 text-center shadow-[0_20px_50px_rgba(0,0,0,0.25)]"
       >
-        <p className="text-[11px] tracking-[0.3em] uppercase text-[#d4a63c]">
-          Sharing the joy
+        <p className="text-[16px] tracking-[0.3em] uppercase text-[#d4a63c] font-semibold">
+          Warm Regards, 
         </p>
 
         <div className="mt-4 space-y-2">
@@ -30,30 +30,22 @@ export default function LadkiWeather() {
           ))}
         </div>
 
-        <div className="mx-auto my-3 h-px w-24 bg-[#d4a63c]/50" />
-        <div className="mt-4 space-y-2">
+        <div className="mx-auto my-3 h-px w-24 bg-[#d4a63c]/50 mt-4" />
+        <p className="text-[16px] tracking-[0.3em] uppercase text-[#d4a63c] font-semibold mt-2">
+          R S V P 
+        </p>
+
+        <div className="mt-2 space-y-2">
           <p className="text-[15px] md:text-2xl text-[#f6e6dc] font-serif">
-            Smt Chaya Ben <br />
-            Shri Ramesh Bhai Sanghvi
+            Praveen Burad - +91 9820141726 / +91 8928141995<br />
+            Kiran Jain - +91 8156010265 / +91 8780201122 <br />
+            Laxman Nahar - +91 9962122297<br />
+Daksh Burad- +91 99874 51470
           </p>
         </div>
 
-        <div className="mx-auto my-3 h-px w-24 bg-[#d4a63c]/50" />
-        <div className="mt-4 space-y-2">
-          <p className="text-[15px] md:text-2xl text-[#f6e6dc] font-serif">
-            Smt Sona Ben <br />
-            Shri Vijay Bhai Sanghvi
-          </p>
-        </div>
-
-        <div className="mx-auto my-3 h-px w-24 bg-[#d4a63c]/50" />
-        <div className="mt-4 space-y-2">
-          <p className="text-[15px] md:text-2xl text-[#f6e6dc] font-serif">
-            Smt Kavita Ben
-            <br />
-            Shri Yogesh Bhai Sanghvi
-          </p>
-        </div>
+       
+        
       </div>
     </section>
   );

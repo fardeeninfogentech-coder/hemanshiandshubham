@@ -2,10 +2,10 @@
 
 const venues = [
   {
-    title: "Maira Resort & Convention Centre",
-    place: "NH-6, near International Cricket Stadium, Umariya, Raipur, Chhattisgarh 493441",
+    title: "Green Paradise",
+    place: "Parujan Gaam, Maroli-Ubhrat Road, Parujan, Gujarat 396436",
    
-    link: "https://maps.app.goo.gl/pwRmcr1M36NdXbLKA",
+    link: "https://maps.app.goo.gl/UV5wyMDMS98VNZvf6",
   },
 
 

@@ -20,7 +20,7 @@ export default function LadkeDetails() {
 
       <div className="mt-8 text-center">
         <h2 className="text-[#B35800] great-vibes-regular text-center mt-14 md:text-4xl text-[38px] lg:text-[60px] leading-tight font-bold">
-          Harshil Dhanuka
+          Shubham Sa
         </h2>
 <p className="text-[#B35800] font-cormorant-garamond lg:text-[30px] md:text-2xl text-[16px]">
           (GrandSon of Late Mahavir Prasad Dhanuka & Late Krishna Devi Dhanuka)
@@ -35,7 +35,7 @@ export default function LadkeDetails() {
             With
           </span>
           <br />
-          Vritti Sanghvi
+          Hemanshi (Charmi)
         </h2>
 <p className="text-[#B35800] font-cormorant-garamond lg:text-[30px] md:text-2xl text-[16px]">
           (GrandDaughter of Late Ramniklal Maniklal Sanghvi & Smt. Vijaya Ben Sanghvi)
