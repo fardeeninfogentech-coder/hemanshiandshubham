@@ -308,7 +308,7 @@ export default function ScratchText({ onReveal }) {
           textShadow: "0 1px 6px rgba(255,215,0,.35)",
         }}
       >
-        3<sup className="text-[16px] mr-2">rd </sup> February 2027
+       2<sup className="text-[16px] mr-2">nd </sup> February 2027
       </div>
 
       <canvas
